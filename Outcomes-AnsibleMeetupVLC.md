@@ -7,6 +7,10 @@
 
 * New tooling around the Ansible world!
 
+* ansible-navigator:
+  * References: 
+      - https://www.techbeatly.com/ansible-navigator-cheat-sheet/
+
 * Execution Environments:
   * References: 
       - https://www.ansible.com/blog/whats-new-in-ansible-automation-platform-2-automation-execution-environments
